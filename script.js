@@ -27,7 +27,7 @@ function initActiveNav(sections, navLinks) {
       const link = linkBySectionId.get(entry.target.id);
       if (link) {
         link.classList.add('active');
-        link.setAttribute('aria-current', 'page');
+        link.setAttribute('aria-current', 'true');
       }
     });
   }, { rootMargin: '-40% 0px -50% 0px' });

@@ -37,7 +37,7 @@ Single scrolling page (`index.html`) with anchor navigation:
    Engine → Narrativa → Zooplus → Exceltic, each with dates and 1–2 tightened bullets.
 4. **Skills** — grouped tag clusters matching the resume's tech categories.
 5. **Projects** — cards for the 5 projects above, with stack tags and outbound links where
-   available (teneo.ai, pirateblood.com, narrativa.com, zooplus.com, interaction-aero.eu).
+   available (teneo.ai, pirateblood.com, narrativa.com, zooplus.com).
 6. **Education** — compact list of bootcamp/courses/degrees.
 7. **Contact** — direct `mailto:` and LinkedIn links. No backend contact form (GitHub Pages
    serves static files only; a real form would need a third-party service, which was explicitly
