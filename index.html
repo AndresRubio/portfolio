@@ -62,7 +62,7 @@
         <h2>02. Experience</h2>
         <ol class="timeline" role="list">
           <li class="timeline-item">
-            <p class="timeline-meta">March 2023 – Present · Barcelona, remote</p>
+            <p class="timeline-meta">March 2023 – August 2026 · Barcelona, remote</p>
             <h3 class="timeline-role">SW Engineer &amp; AI Engineer — Artificial Solutions</h3>
             <ul>
               <li>SaaS platform for conversational AI; led GenAI R&amp;D covering RAG, LLM evaluation, and synthetic data generation.</li>
@@ -193,6 +193,111 @@
         <h2>04. Projects</h2>
         <div class="project-grid">
           <article class="project-card">
+            <h3>boe-agent <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              Audits Spanish public spending from two official open sources. A web demo has search,
+              a dossier per recipient, metrics and a chat that turns questions into guarded SQL on
+              open-weight models. It holds 1,684,100 grants and 23,820 contracts, covering 2025 and
+              2026 up to 20 December.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">Python</li>
+              <li class="tag">PostgreSQL</li>
+              <li class="tag">Text-to-SQL</li>
+              <li class="tag">SQL guardrails</li>
+              <li class="tag">Evals</li>
+              <li class="tag">Ollama</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/boe-agent" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>mcp-lab <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              An MCP server for spec 2026-07-28 on the official Python SDK v2. It sits behind a
+              gateway with a tool registry (tools are off by default), redaction of results and
+              rate limits per caller. The official conformance suite runs in CI.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">MCP</li>
+              <li class="tag">Python SDK v2</li>
+              <li class="tag">FastMCP</li>
+              <li class="tag">Gateway</li>
+              <li class="tag">Conformance tests</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/mcp-lab" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>axial <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              A CLI that takes raw LLM traces through error analysis to a judge. The judge is
+              measured against human labels before it can gate CI. Tagged v0.1.0.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">Evals</li>
+              <li class="tag">LLM judges</li>
+              <li class="tag">Error analysis</li>
+              <li class="tag">CLI</li>
+              <li class="tag">Python</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/ai-evals" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>semantic-lab <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              One invented coffee company modelled as a taxonomy, an ontology, a knowledge graph
+              and a semantic layer. A local agent answers questions over them, scored on 27
+              questions with stored answers, 9 of them held out.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">Knowledge graphs</li>
+              <li class="tag">SKOS</li>
+              <li class="tag">OWL</li>
+              <li class="tag">SHACL</li>
+              <li class="tag">Neo4j</li>
+              <li class="tag">Cube</li>
+              <li class="tag">Ollama</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/semantic-lab" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>andres-skills <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              Claude Code plugins and skills. The largest is a pipeline that takes a GitHub issue
+              to a reviewed pull request. One recorded run opened its pull request after 788
+              seconds and 4.12 dollars.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">Claude Code</li>
+              <li class="tag">Coding agents</li>
+              <li class="tag">GitHub Actions</li>
+              <li class="tag">Plugins</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/andres-skills" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
+            <h3>local-jev <span class="project-tag-inline">On GitHub</span></h3>
+            <p>
+              A local server that gives agents typed decisions (yes or no, a choice, a rubric
+              score) with probabilities. It runs the open-weight Laya model on Apple Silicon and
+              speaks MCP, REST and a CLI. Median latency is 24 ms for one short question, with an
+              eval set of 60 hand-labelled items.
+            </p>
+            <ul class="tag-list" role="list">
+              <li class="tag">Decision models</li>
+              <li class="tag">MLX</li>
+              <li class="tag">MCP</li>
+              <li class="tag">REST</li>
+              <li class="tag">Calibration</li>
+            </ul>
+            <a href="https://github.com/AndresRubio/jev-test" target="_blank" rel="noopener">View on GitHub →</a>
+          </article>
+
+          <article class="project-card">
             <h3>Conversational AI SaaS Platform</h3>
             <p>
               Full-cycle design and implementation of a SaaS platform for low-code conversational
@@ -288,7 +393,7 @@
     <section id="contact" class="section">
       <div class="container">
         <h2>06. Contact</h2>
-        <p>I'm currently exploring new opportunities — feel free to reach out.</p>
+        <p>I'm available now for AI engineering roles. Feel free to reach out.</p>
         <div class="contact-links">
           <a href="mailto:andres.rubio.saz@gmail.com" class="icon-link">andres.rubio.saz@gmail.com</a>
           <a href="https://www.linkedin.com/in/andresrubiodelsaz" class="icon-link" target="_blank" rel="noopener">LinkedIn</a>
